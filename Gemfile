@@ -52,7 +52,7 @@ group :development, :test do
   gem "dotenv-rails", "~> 3.2"
 
   # Generate fake data
-  gem "faker", "~> 3.6"
+  gem "faker", "~> 3.7"
 end
 
 # Authentication
